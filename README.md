@@ -22,4 +22,4 @@ java Complexidade
 - José Germano
 
 ## Vídeo
-Link: (coloque aqui o link do YouTube/TikTok/Instagram)
+Link: https://youtu.be/vkTbj9rMhGo?si=98bklfPB8sXa85Aj
